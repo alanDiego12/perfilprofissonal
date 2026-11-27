@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang='pt-BR'>
+<head>
+    <meta charset='utf-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <title>ALAN Desenvolvedor Front-end</title>
+    <meta name='description' content='Portfólio de Alan, estudante de desenvolvimento front-end, mostrando projetos e habilidades em HTML, CSS e JavaScript.'>
+    <link rel="icon" href="img/favicon.alg" type="image/alg+xml">
+    <link rel='stylesheet' href="CSS/main.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+    <!---========= CABECALHO E MENU ==========-->
+    <header class="topo">
+        <div class="container topo-conteudo">
+            <a class="logo" href="#inicio">Alan Diego</a>
+
+            <button class="botao-menu" type="button" aria-expanded="false" aria-controls="menu">
+                <span class="visuamente-oculto">Abrir menu</span>
+            </button>
+
+            <nav arial-label="Principal">
+                <ul id="menu" class="menu">
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#formacao">Formação</a></li>
+                    <li><a href="#habilidades">Habilidades</a></li>
+                    <li><a href="#projetos">Projetos</a></li>
+                    <li><a href="#contato">Contato</a></li>
+            </nav>
+        </div>
+    </header>
+
+    <main id="conteudo">
+        <section class="apresentacao" id="inicio">
+            <div class="container apresentacao-conteudo">
+
+                <img class="apresentacao-foto" src="img/foto-perfil.jpg" alt="Foto de Alan Diego" width="220" height="220">
+
+                <div>
+                    <p class="saudacao">Olá, eu sou Alan Diego!</p>
+                    <h1>Alan Diego da Silva Cirino</h1>
+                    <p class="cargo">Desenvolvedor Front-end em Formação</p>
+                    <p class="resumo">
+                        Estudante de Análise e Desenvolvimento de Sistemas, apaixonado por tecnologia e desenvolvimento web. Estou em busca de oportunidades para aplicar meus conhecimentos em HTML, CSS e JavaScript, contribuindo para projetos inovadores e desafiadores.
+                    </p>
+
+                    <div class="botoes">
+                        <a class="botao" href="#projetos">Ver Projetos</a>
+                        <a class="botao botao-secundario" href="#contato">Entrar em Contato</a>
+                        <a class="botao botao-secundario" href="docs/curriculo.pdf" download>Baixar Currículo</a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+        <!---========= SOBRE MIM ==========-->
+        <section class="sobre" id="sobre">
+            <div class="container sobre-conteudo">
+                <h2>Sobre Mim</h2>
+                <p>
+                    Sou um estudante dedicado de Análise e Desenvolvimento de Sistemas, com foco em desenvolvimento front-end. Tenho experiência prática em HTML, CSS e JavaScript, e estou sempre buscando aprender novas tecnologias e aprimorar minhas habilidades. Meu objetivo é criar interfaces web intuitivas e responsivas, proporcionando uma excelente experiência ao usuário.
+                </p>
+                <p>
+                   procuro estagios ou oportunidades de trabalho que me permitam aplicar meus conhecimentos e crescer profissionalmente na área de desenvolvimento web. 
+                </p>
+            </div>
+        </section>
+
+        <!---========= FORMACAO ==========-->
+        <section class="secao secao-alternada" id="formacao">
+            <div class="container">
+                <h2>Formação</h2>
+                <ul class="formacao-lista">
+                    <li>
+                        <h3>Engenharia de Software</h3>
+                        <p>Instituição: CEUNSP</p>
+                        <p>Período: 2026- Previsão de conclusão: 2030</p>
+                    </li>
+                    <li class="item-formacao">
+                        <h3>Ensino Médio</h3>
+                        <p>Instituição: ACYLINO</p>
+                        <p>Concluido em 2020</p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!---========= HABILIDADES ==========-->
+        <section class="habilidades" id="habilidades">
+            <div class="container">
+                <h2>Habilidades</h2>
+                <ul class="habilidades-lista">
+                    <li>HTML5</li>
+                    <li>CSS3</li>
+                    <li>JavaScript</li>
+                    <li>Git e GitHub</li>
+                    <li>Trabalho em Equipe</li>
+                </ul>
+            </div>
+        </section>
+
+        <!---========= PROJETOS ==========-->
+        <section class="secao secao-alternada" id="projetos">
+            <div class="container">
+                <h2>Projetos</h2>
+                <p>Alguns dos meus projetos estão disponíveis no meu GitHub.</p>
+
+                <div class="grade-projetos">
+                    <article class="card-projeto">
+                    <img src="img/projeto-1.jpg" alt="Tela inicial da lista de tarefas" width="600" height="340">
+                    <div class="card-conteudo">
+                        <h3>Lista de Tarefas</h3>
+                        <p>Aplicação web para gerenciamento de tarefas pendentes.</p>
+                        <ul>
+                            <li>HTML5</li>
+                            <li>CSS3</li>
+                            <li>JavaScript</li>
+                        </ul>
+                        <div class="links-projeto">
+                            <a href="https://github.com/alanDiego12/algor-timos-">Código</a>
+                            <a href="https://github.com/alanDiego12?tab=repositories">Ver online</a>
+                        </div>
+                    </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <!-- ========= CONTATO ========-->
+         <section class="contato" id="contato">
+            <div class="container">
+                <h2>Contato</h2>
+                <p>Entre em contato comigo através do formulário abaixo ou pelas redes sociais.</p>
+
+                <ul class="lista-contato">
+                    <li>
+                        <span class="rotulo-contato">E-mail</span>
+                        <a href="alan.killua.12@gmail.com">alan.killua.12@gmail.com</a>
+                    </li>
+                    <li>
+                        <span class="rotulo-contato">LinkedIn</span>
+                        <a href="https://www.linkedin.com/public-profile/settings/?trk=d_flagship3_profile_self_view_public_profile&lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base%3BytWFCjX7TRCurpuDibuBgA%3D%3D">https://www.linkedin.com/public-profile/settings/?trk=d_flagship3_profile_self_view_public_profile</li>
+                    <li>
+                        <span class="rotulo-contato">GitHub</span>
+                        <a href="https://github.com/alanDiego12" target="_blank">github.com/alanDiego12</a>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+    </main>
+
+    <!---========= RODAPE ==========-->
+    <footer class="rodape">
+        <div class="container">
+            <p>&copy; <span id="ano"></span>  Alan Diego. Feito com HTML, CSS e javascript.</p>
+            <p><a href="#inicio">Voltar ao topo</a></p>
+        </div>
+    </footer>
+
+</body>
+</html>
